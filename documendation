@@ -1,0 +1,21 @@
+What does each method do?
+input() gets and validates the number of students (must be greater than 0).
+getTransport() gets and validates the transport cost per student (cannot be negative).
+getLunch() asks whether the group wants lunch (yes or no).
+oneStudent() calculates the cost for one student (admission + transport + optional lunch).
+total() calculates the total cost for the whole group.
+output() displays the final cost summary.
+
+Which methods return a value? Why?
+input(), getTransport(), getLunch(), oneStudent(), and total() return values because main needs those inputs and results to pass to the other methods. output() is void because it only prints.
+
+Which values are passed as parameters?
+oneStudent(t, b) gets transport cost (t) and lunch choice (b).
+total(n, one) gets number of students (n) and one-student cost (one).
+output(n, t, b, one, tot) gets students (n), transport (t), lunch (b), one-student cost (one), and group total (tot).
+
+How does dividing the program into methods make it easier to understand or change?
+Each method handles one small task, so the code is easier to read. If a price or rule changes, you only have to update one method instead of the whole program.
+
+Identify one piece of code that could be reused in another program.
+input() or getLunch() could be reused in another program that needs to ask the user for a positive number or a yes/no answer.
